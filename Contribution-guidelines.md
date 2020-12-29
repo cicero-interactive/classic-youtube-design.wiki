@@ -1,3 +1,7 @@
+# Spacing
+All lines have a maximum length of 100 columns.
+
+
 # Comments
 
 ## h1 comments
@@ -34,8 +38,3 @@ Optional description/links etc.
 - Comment opener + 75 asterisks
 - Comment
 - Comment closer + 75 asterisks
-
-
-
-# Spacing
-All lines have a maximum length of 100 columns.
